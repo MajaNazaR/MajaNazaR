@@ -122,3 +122,8 @@ me.say_hi()
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2020,50:8B0000,100:090909&height=120&section=footer" width="100%" />
 
 </div>
+<div align="center">
+  <img src="./nazar-profile.jpg.jpeg"
+       width="180"
+       alt="Mohamed Nazar Ali"/>
+</div>
