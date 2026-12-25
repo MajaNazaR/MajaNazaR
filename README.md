@@ -70,4 +70,8 @@ I'm **Mohamed Nazar Ali**, a Computer Science Engineer and aspiring software dev
 
 **CODE • LEARN • BUILD • GROW**
 
-</div>
+</div>    ## 🏆 GITHUB TROPHIES
+
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=MajaNazaR&theme=matrix&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" width="100%" alt="GitHub Trophies"/>
+</p>
