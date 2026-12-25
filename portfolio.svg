@@ -208,8 +208,32 @@
 </g>
 
 <!-- HEARTBEAT -->
-<path d="M55 1055H120L140 1038L158 1075L180 1018L200 1055H270L290 1040L310 1055H550"
- fill="none" stroke="#ff3155" stroke-width="3" filter="url(#glow)"/>
+<!-- ANIMATED NEON HEARTBEAT -->
+<g transform="translate(55 1055)" fill="none"
+   stroke="#ff1744" stroke-width="3"
+   stroke-linecap="round" stroke-linejoin="round"
+   filter="url(#glow)">
+
+  <path d="M0 0 H110 L130 0 L148 -18 L165 30 L190 -42 L214 0 H310 L330 0">
+    <animate attributeName="stroke-dasharray"
+      values="0,1000;1000,0" dur="2.5s"
+      repeatCount="indefinite"/>
+  </path>
+
+  <path d="M330 0 C300 -35 260 0 330 55 C400 0 360 -35 330 0Z"
+    stroke="#ff3155" stroke-width="4">
+    <animateTransform attributeName="transform"
+      type="scale" values="1;1.12;1" dur="1s"
+      repeatCount="indefinite"
+      additive="sum"/>
+  </path>
+
+  <path d="M385 0 H440 L460 -18 L480 25 L500 -40 L520 0 H550">
+    <animate attributeName="opacity"
+      values=".35;1;.35" dur="1s"
+      repeatCount="indefinite"/>
+  </path>
+</g>
 
 <!-- PANEL 04 PROJECT SHOWCASE -->
 <g font-family="Orbitron,Arial,sans-serif">
