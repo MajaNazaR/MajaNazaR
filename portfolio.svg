@@ -1,0 +1,241 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+<defs>
+  <linearGradient id="bg" x2="1" y2="1">
+    <stop stop-color="#020204"/>
+    <stop offset=".5" stop-color="#160008"/>
+    <stop offset="1" stop-color="#030305"/>
+  </linearGradient>
+  <linearGradient id="red" x2="1" y2="1">
+    <stop stop-color="#ff8b9e"/>
+    <stop offset=".35" stop-color="#ff1744"/>
+    <stop offset="1" stop-color="#790018"/>
+  </linearGradient>
+  <linearGradient id="metal" x2="1" y2="1">
+    <stop stop-color="#ffb4c0"/>
+    <stop offset=".25" stop-color="#7b172b"/>
+    <stop offset=".5" stop-color="#ff304f"/>
+    <stop offset=".75" stop-color="#3b0b17"/>
+    <stop offset="1" stop-color="#ff8295"/>
+  </linearGradient>
+  <linearGradient id="panel" x2="0" y2="1">
+    <stop stop-color="#19060d"/>
+    <stop offset=".5" stop-color="#090609"/>
+    <stop offset="1" stop-color="#17040a"/>
+  </linearGradient>
+  <radialGradient id="planet">
+    <stop stop-color="#ff879b"/>
+    <stop offset=".45" stop-color="#c10b35"/>
+    <stop offset="1" stop-color="#26000b"/>
+  </radialGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="5" result="blur"/>
+    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="18"/>
+  </filter>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+    <path d="M28 0H0V28" fill="none" stroke="#8d1731" stroke-opacity=".2" stroke-width="1"/>
+    <circle cx="2" cy="2" r="1" fill="#ff3155" opacity=".35"/>
+  </pattern>
+  <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+    <circle cx="3" cy="3" r="1" fill="#ff3155" opacity=".4"/>
+  </pattern>
+  <clipPath id="clip1"><rect x="28" y="390" width="560" height="340" rx="18"/></clipPath>
+  <clipPath id="clip2"><rect x="612" y="390" width="560" height="340" rx="18"/></clipPath>
+  <clipPath id="clip3"><rect x="28" y="750" width="560" height="340" rx="18"/></clipPath>
+  <clipPath id="clip4"><rect x="612" y="750" width="560" height="340" rx="18"/></clipPath>
+</defs>
+
+<!-- BACKGROUND -->
+<rect width="1200" height="1200" fill="url(#bg)"/>
+<rect width="1200" height="1200" fill="url(#grid)"/>
+<circle cx="1000" cy="180" r="220" fill="#b90032" opacity=".13" filter="url(#soft)"/>
+<circle cx="150" cy="850" r="220" fill="#c00035" opacity=".1" filter="url(#soft)"/>
+
+<!-- TOP BANNER -->
+<path d="M0 0H1200V365H0Z" fill="#080407" stroke="#8d102b" stroke-width="2"/>
+<path d="M0 0H1200V365H0Z" fill="url(#grid)" opacity=".7"/>
+<path d="M0 20H240L280 0M1200 25H1050L1010 0M0 335H300L340 365M1200 335H950L910 365"
+ fill="none" stroke="url(#red)" stroke-width="4" filter="url(#glow)"/>
+
+<!-- CITY LIGHTS -->
+<g fill="#310b19" stroke="#b7193c" stroke-opacity=".5">
+  <path d="M0 300V220H35V180H70V300ZM75 300V155H120V300ZM125 300V210H165V300ZM175 300V175H215V300Z"/>
+  <path d="M850 300V230H890V300ZM900 300V175H940V300ZM945 300V215H985V300Z"/>
+</g>
+<g stroke="#ff244b" stroke-width="2" opacity=".7">
+  <path d="M15 245h12m-12 15h12m65-85h12m-12 18h12m90-3h12m-12 18h12"/>
+</g>
+
+<!-- PLANET -->
+<circle cx="930" cy="130" r="115" fill="#ff1744" opacity=".15" filter="url(#soft)"/>
+<circle cx="930" cy="130" r="86" fill="url(#planet)" stroke="#ff637e" stroke-width="2"/>
+<path d="M850 105Q930 65 1008 105M855 150Q930 185 1005 145M880 65Q910 130 880 195"
+ fill="none" stroke="#ff9bab" stroke-opacity=".28" stroke-width="5"/>
+
+<!-- DEVELOPER SILHOUETTE -->
+<g fill="#050407" stroke="#4d1020" stroke-width="3">
+  <path d="M770 350Q760 285 790 225Q805 180 850 185Q900 185 916 235L930 350Z"/>
+  <path d="M795 235Q800 160 855 155Q910 165 916 235Q890 260 850 260Q815 260 795 235Z"/>
+  <path d="M810 280Q760 290 735 340L720 365H970L945 335Q920 290 885 280Z"/>
+</g>
+<path d="M820 310L850 335L880 310M850 335V360" stroke="#ff234b" stroke-width="7" fill="none" filter="url(#glow)"/>
+
+<!-- MAIN NAME -->
+<text x="55" y="105" fill="#f8e9ed" font-family="Orbitron,Arial,sans-serif" font-size="20" letter-spacing="8">PERSONAL DEVELOPER PORTFOLIO</text>
+<text x="55" y="190" fill="#ffffff" font-family="Orbitron,Arial,sans-serif" font-size="65" font-weight="900" letter-spacing="1">MOHAMED</text>
+<text x="55" y="265" fill="url(#red)" font-family="Orbitron,Arial,sans-serif" font-size="68" font-weight="900" letter-spacing="1">NAZAR ALI</text>
+<text x="60" y="315" fill="#ffffff" font-family="Arial,sans-serif" font-size="25" font-weight="bold" letter-spacing="8">ASPIRING SOFTWARE DEVELOPER</text>
+<path d="M60 335H690" stroke="url(#red)" stroke-width="3" filter="url(#glow)"/>
+<text x="60" y="360" fill="#ff9bad" font-family="Arial,sans-serif" font-size="17" letter-spacing="3">TURNING IDEAS INTO REALITY</text>
+
+<!-- PANEL DRAWING FUNCTION: four custom metallic frames -->
+<g filter="url(#glow)" fill="none" stroke="url(#metal)" stroke-width="2">
+  <rect x="28" y="390" width="560" height="340" rx="18"/>
+  <rect x="612" y="390" width="560" height="340" rx="18"/>
+  <rect x="28" y="750" width="560" height="340" rx="18"/>
+  <rect x="612" y="750" width="560" height="340" rx="18"/>
+</g>
+<g fill="url(#panel)">
+  <rect x="32" y="394" width="552" height="332" rx="15"/>
+  <rect x="616" y="394" width="552" height="332" rx="15"/>
+  <rect x="32" y="754" width="552" height="332" rx="15"/>
+  <rect x="616" y="754" width="552" height="332" rx="15"/>
+</g>
+<g fill="url(#grid)" opacity=".6">
+  <rect x="32" y="394" width="552" height="332" rx="15"/>
+  <rect x="616" y="394" width="552" height="332" rx="15"/>
+  <rect x="32" y="754" width="552" height="332" rx="15"/>
+  <rect x="616" y="754" width="552" height="332" rx="15"/>
+</g>
+
+<!-- PANEL 01 IDENTITY -->
+<g clip-path="url(#clip1)">
+  <circle cx="475" cy="560" r="105" fill="#b50031" opacity=".13" filter="url(#soft)"/>
+  <circle cx="475" cy="560" r="75" fill="none" stroke="#ff244b" stroke-width="3" opacity=".8"/>
+  <circle cx="475" cy="560" r="90" fill="none" stroke="#9b1833" stroke-width="2" stroke-dasharray="8 8"/>
+  <path d="M390 640L475 470L560 640" fill="none" stroke="#ff234b" stroke-opacity=".22" stroke-width="3"/>
+</g>
+<g font-family="Orbitron,Arial,sans-serif">
+  <text x="55" y="435" fill="#ff5875" font-size="23" font-weight="bold">01 / PREMIUM IDENTITY</text>
+  <path d="M55 450H550" stroke="#9e1632" stroke-width="2"/>
+  <text x="55" y="515" fill="#ffffff" font-size="42" font-weight="bold">MOHAMED</text>
+  <text x="55" y="565" fill="#ff3458" font-size="42" font-weight="bold">NAZAR ALI</text>
+  <text x="55" y="610" fill="#f4dce2" font-family="Arial,sans-serif" font-size="20">COMPUTER SCIENCE ENGINEER</text>
+  <text x="55" y="665" fill="#ff9aaa" font-family="Arial,sans-serif" font-size="18">Code with passion.</text>
+  <text x="55" y="692" fill="#ff9aaa" font-family="Arial,sans-serif" font-size="18">Build with purpose.</text>
+</g>
+
+<!-- PANEL 02 TECHNICAL SKILLS -->
+<g font-family="Orbitron,Arial,sans-serif">
+  <text x="640" y="435" fill="#ff5875" font-size="23" font-weight="bold">02 / TECHNICAL SKILLS</text>
+  <path d="M640 450H1135" stroke="#9e1632" stroke-width="2"/>
+  <text x="640" y="480" fill="#f4dce2" font-family="Arial,sans-serif" font-size="17">TECHNOLOGIES I WORK WITH</text>
+</g>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+  <g stroke="#ff3155" fill="#10070c" stroke-width="2">
+    <path d="M640 510h88l15 15v75h-103z"/>
+    <path d="M745 510h88l15 15v75h-103z"/>
+    <path d="M850 510h88l15 15v75h-103z"/>
+    <path d="M955 510h88l15 15v75h-103z"/>
+    <path d="M1060 510h88l15 15v75h-103z"/>
+    <path d="M640 620h88l15 15v65h-103z"/>
+    <path d="M745 620h88l15 15v65h-103z"/>
+    <path d="M850 620h88l15 15v65h-103z"/>
+    <path d="M955 620h88l15 15v65h-103z"/>
+    <path d="M1060 620h88l15 15v65h-103z"/>
+  </g>
+  <g font-size="17" fill="#ffffff" font-weight="bold">
+    <text x="690" y="555" fill="#ffd34e" font-size="28">Py</text>
+    <text x="795" y="555" fill="#c49bff" font-size="26">.NET</text>
+    <text x="900" y="555" fill="#d7b4ff" font-size="27">C#</text>
+    <text x="1005" y="555" fill="#55c8ff" font-size="25">SQL</text>
+    <text x="1110" y="555" fill="#ff526a" font-size="27">A</text>
+    <text x="690" y="660" font-size="25">5</text>
+    <text x="795" y="660" font-size="25">3</text>
+    <text x="900" y="660" font-size="25">J</text>
+    <text x="1005" y="660" font-size="25">Git</text>
+    <text x="1110" y="660" font-size="25">GH</text>
+    <text x="690" y="590">Python</text>
+    <text x="795" y="590">.NET</text>
+    <text x="900" y="590">C#</text>
+    <text x="1005" y="590">SQL</text>
+    <text x="1110" y="590">Angular</text>
+    <text x="690" y="700">HTML</text>
+    <text x="795" y="700">CSS</text>
+    <text x="900" y="700">Java</text>
+    <text x="1005" y="700">Git</text>
+    <text x="1110" y="700">GitHub</text>
+  </g>
+</g>
+
+<!-- PANEL 03 DEVELOPER DASHBOARD -->
+<g font-family="Orbitron,Arial,sans-serif">
+  <text x="55" y="795" fill="#ff5875" font-size="23" font-weight="bold">03 / DEVELOPER DASHBOARD</text>
+  <path d="M55 810H550" stroke="#9e1632" stroke-width="2"/>
+  <text x="55" y="845" fill="#f4dce2" font-family="Arial,sans-serif" font-size="17">MY DEVELOPER JOURNEY</text>
+</g>
+<g font-family="Arial,sans-serif">
+  <g fill="#10070c" stroke="#ff3155" stroke-width="2">
+    <rect x="55" y="870" width="145" height="75" rx="12"/>
+    <rect x="215" y="870" width="145" height="75" rx="12"/>
+    <rect x="55" y="960" width="145" height="75" rx="12"/>
+    <rect x="215" y="960" width="145" height="75" rx="12"/>
+  </g>
+  <g fill="#ffffff" text-anchor="middle">
+    <text x="127" y="905" font-size="27" font-weight="bold">02+</text>
+    <text x="127" y="928" font-size="14">Projects</text>
+    <text x="287" y="905" font-size="27" font-weight="bold">08+</text>
+    <text x="287" y="928" font-size="14">Technologies</text>
+    <text x="127" y="995" font-size="25" font-weight="bold">CSE</text>
+    <text x="127" y="1018" font-size="14">Education</text>
+    <text x="287" y="995" font-size="25" font-weight="bold">2026</text>
+    <text x="287" y="1018" font-size="14">Graduate</text>
+  </g>
+</g>
+<g transform="translate(385 875)">
+  <text x="0" y="0" fill="#ffffff" font-family="Arial,sans-serif" font-size="17">CONTRIBUTION ACTIVITY</text>
+  <g fill="#5d1024">
+    <rect x="0" y="20" width="16" height="16" rx="3"/><rect x="22" y="20" width="16" height="16" rx="3"/><rect x="44" y="20" width="16" height="16" rx="3"/><rect x="66" y="20" width="16" height="16" rx="3"/><rect x="88" y="20" width="16" height="16" rx="3"/><rect x="110" y="20" width="16" height="16" rx="3"/><rect x="132" y="20" width="16" height="16" rx="3"/><rect x="154" y="20" width="16" height="16" rx="3"/>
+    <rect x="0" y="42" width="16" height="16" rx="3"/><rect x="22" y="42" width="16" height="16" rx="3"/><rect x="44" y="42" width="16" height="16" rx="3"/><rect x="66" y="42" width="16" height="16" rx="3"/><rect x="88" y="42" width="16" height="16" rx="3"/><rect x="110" y="42" width="16" height="16" rx="3"/><rect x="132" y="42" width="16" height="16" rx="3"/><rect x="154" y="42" width="16" height="16" rx="3"/>
+    <rect x="0" y="64" width="16" height="16" rx="3"/><rect x="22" y="64" width="16" height="16" rx="3"/><rect x="44" y="64" width="16" height="16" rx="3"/><rect x="66" y="64" width="16" height="16" rx="3"/><rect x="88" y="64" width="16" height="16" rx="3"/><rect x="110" y="64" width="16" height="16" rx="3"/><rect x="132" y="64" width="16" height="16" rx="3"/><rect x="154" y="64" width="16" height="16" rx="3"/>
+    <rect x="0" y="86" width="16" height="16" rx="3"/><rect x="22" y="86" width="16" height="16" rx="3"/><rect x="44" y="86" width="16" height="16" rx="3"/><rect x="66" y="86" width="16" height="16" rx="3"/><rect x="88" y="86" width="16" height="16" rx="3"/><rect x="110" y="86" width="16" height="16" rx="3"/><rect x="132" y="86" width="16" height="16" rx="3"/><rect x="154" y="86" width="16" height="16" rx="3"/>
+  </g>
+  <g fill="#ff3155">
+    <rect x="22" y="20" width="16" height="16" rx="3"/><rect x="88" y="20" width="16" height="16" rx="3"/><rect x="132" y="42" width="16" height="16" rx="3"/><rect x="44" y="64" width="16" height="16" rx="3"/><rect x="110" y="86" width="16" height="16" rx="3"/>
+  </g>
+</g>
+
+<!-- HEARTBEAT -->
+<path d="M55 1055H120L140 1038L158 1075L180 1018L200 1055H270L290 1040L310 1055H550"
+ fill="none" stroke="#ff3155" stroke-width="3" filter="url(#glow)"/>
+
+<!-- PANEL 04 PROJECT SHOWCASE -->
+<g font-family="Orbitron,Arial,sans-serif">
+  <text x="640" y="795" fill="#ff5875" font-size="23" font-weight="bold">04 / PROJECT SHOWCASE</text>
+  <path d="M640 810H1135" stroke="#9e1632" stroke-width="2"/>
+  <text x="640" y="845" fill="#f4dce2" font-family="Arial,sans-serif" font-size="17">BUILDING USEFUL SOLUTIONS</text>
+</g>
+<g>
+  <rect x="645" y="870" width="490" height="90" rx="12" fill="#10070c" stroke="#ff3155" stroke-width="2"/>
+  <rect x="645" y="975" width="490" height="90" rx="12" fill="#10070c" stroke="#ff3155" stroke-width="2"/>
+  <g fill="none" stroke="#ff3155" stroke-width="4">
+    <path d="M670 930L700 900L730 915L750 885M680 940H750"/>
+    <path d="M680 1000H740L750 1035H690Z M695 1045a6 6 0 1 0 0 1 M735 1045a6 6 0 1 0 0 1"/>
+  </g>
+  <g font-family="Arial,sans-serif">
+    <text x="780" y="900" fill="#ffffff" font-size="21" font-weight="bold">ERP STOCK MANAGEMENT</text>
+    <text x="780" y="928" fill="#ff9bad" font-size="16">Angular · .NET · MS SQL Server</text>
+    <text x="780" y="948" fill="#d6c2c8" font-size="14">Inventory · Barcode · Dashboard</text>
+    <text x="780" y="1008" fill="#ffffff" font-size="21" font-weight="bold">E-COMMERCE DATABASE</text>
+    <text x="780" y="1035" fill="#ff9bad" font-size="16">MySQL · SQL</text>
+    <text x="780" y="1055" fill="#d6c2c8" font-size="14">Orders · Products · Relational DB</text>
+  </g>
+</g>
+
+<!-- FOOTER -->
+<path d="M0 1110H1200" stroke="#ff3155" stroke-width="2" filter="url(#glow)"/>
+<text x="600" y="1150" text-anchor="middle" fill="#ff7890" font-family="Orbitron,Arial,sans-serif" font-size="22" letter-spacing="7">CONNECT WITH ME</text>
+<text x="600" y="1180" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="17">GITHUB  |  LINKEDIN  |  OPEN TO OPPORTUNITIES</text>
+</svg>
